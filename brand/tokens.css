@@ -1,0 +1,32 @@
+/* IndexHood brand tokens — see BRAND.md */
+:root {
+  /* color */
+  --ih-fern: #29cc6a;
+  --ih-fern-ink: #1fa659;
+  --ih-ink: #111111;
+  --ih-paper: #faf7f0;
+  --ih-card: #ffffff;
+  --ih-banana: #ffd23f;
+  --ih-sky: #4d9de0;
+  --ih-tomato: #ff5a5f;
+  --ih-stone: #6b6b6b;
+
+  /* shadow */
+  --ih-shadow: 4px 4px 0 var(--ih-ink);
+  --ih-shadow-lg: 6px 6px 0 var(--ih-ink);
+  --ih-shadow-pressed: 2px 2px 0 var(--ih-ink);
+
+  /* border */
+  --ih-border: 2px solid var(--ih-ink);
+  --ih-border-thick: 3px solid var(--ih-ink);
+
+  /* radius */
+  --ih-radius-card: 10px;
+  --ih-radius-control: 8px;
+  --ih-radius-pill: 999px;
+
+  /* type */
+  --ih-font-display: "Space Grotesk", "Archivo", system-ui, sans-serif;
+  --ih-font-body: "Inter", system-ui, sans-serif;
+  --ih-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
