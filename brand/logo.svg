@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" role="img" aria-label="IndexHood">
+  <!-- IndexHood logo — mark + wordmark -->
+  <!-- Mark: a 2×2 basket of asset tiles; the green tile is the index that lifts them together -->
+  <g>
+    <rect x="14" y="14" width="112" height="112" rx="14" fill="#111111"/>
+    <rect x="8" y="8" width="112" height="112" rx="14" fill="#FAF7F0" stroke="#111111" stroke-width="5"/>
+    <!-- tiles -->
+    <rect x="24" y="64" width="36" height="36" rx="7" fill="#FFFFFF" stroke="#111111" stroke-width="4.5"/>
+    <rect x="68" y="64" width="36" height="36" rx="7" fill="#FFD23F" stroke="#111111" stroke-width="4.5"/>
+    <rect x="24" y="22" width="36" height="36" rx="7" fill="#FFFFFF" stroke="#111111" stroke-width="4.5"/>
+    <!-- the index tile: green, rising out of the grid -->
+    <rect x="68" y="12" width="36" height="46" rx="7" fill="#29CC6A" stroke="#111111" stroke-width="4.5"/>
+    <path d="M78 42 L86 30 L94 38" fill="none" stroke="#111111" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Wordmark -->
+  <g font-family="'Space Grotesk','Archivo',system-ui,sans-serif" font-weight="700">
+    <text x="150" y="88" font-size="58" letter-spacing="-1.5" fill="#111111">Index<tspan fill="#1FA659">Hood</tspan></text>
+  </g>
+</svg>
