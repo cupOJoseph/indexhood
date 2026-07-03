@@ -1,0 +1,12 @@
+node_modules/
+out/
+cache/
+dist/
+.env
+.env.*
+!.env.example
+.ponder/
+generated/
+.DS_Store
+*.log
+broadcast/
